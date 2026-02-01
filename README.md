@@ -11,26 +11,29 @@ Le workflow comprend :
 - Modélisation supervisée : Random Forest, XGBoost, SVM
 - Modélisation non supervisée : PCA, K-Means, Isolation Forest
 - Comparaison et synthèse des méthodes pour la détection d’anomalies
-
----
+- 
 ## Dataset
-The dataset is too large to host on GitHub.  
-You can download it from the official source: [CICIDS2017 dataset](https://www.unb.ca/cic/datasets/ids-2017.html)
+Le dataset est trop volumineux pour GitHub.
+Téléchargez-le ici: [CICIDS2017 dataset](https://www.unb.ca/cic/datasets/ids-2017.html)
+Placez les fichiers CSV dans le dossier `data/` avant d'exécuter les notebooks.
 
-Place the CSV files in the `data/` folder before running the notebooks.
 
 ## 🧰 Environnement
-
-- **Plateforme** : Google Colab
-- **Langage** : Python 3
-- **Librairies principales** :
+- Plateforme : Google Colab
+- Langage : Python 3
+- Librairies principales :
   - pandas, numpy, matplotlib, seaborn
   - scikit-learn (RandomForest, SVM, PCA, IsolationForest, KMeans)
   - xgboost
   - joblib (sauvegarde de modèles)
-- **Optimisation RAM** : lecture par chunks et conversion des floats en `float32`
+- Optimisation RAM : lecture par chunks et conversion des floats en float32
 
----
+- ## ⚡ Usage
+1. Téléchargez le dataset CICIDS2017 et placez-le dans `data/`
+2. Ouvrez le notebook `Machine_learning.ipynb` sur Google Colab
+3. Exécutez les cellules dans l’ordre
+
+
 
 
 
